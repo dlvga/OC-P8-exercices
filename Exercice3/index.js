@@ -1,4 +1,12 @@
 // Créez votre fonction ici
+function calculateAverage(numbers) {
+    if (numbers === undefined) {
+        return 'No numbers to calculate average';
+    } else {
+        const sum = numbers?.reduce((acc, currentValue) => acc + currentValue, 0);
+        return sum / numbers?.length;
+    }
+}
 
 // Exemples d'utilisation de la fonction
 console.log(calculateAverage([5, 10, 15])) // retourne 10
